@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="P.Rj Nadim — personal website, photos, activities and digital presence.">
+<meta name="theme-color" content="#f7f9fc">
+<title>P.Rj Nadim — Personal Website</title>
+<style>
+:root{--bg:#f7f9fc;--paper:#fff;--ink:#172033;--muted:#687386;--blue:#2878e8;--line:#e6ebf2;--soft:#edf4ff;--shadow:0 18px 50px rgba(23,32,51,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;font-size:1.15rem;letter-spacing:-.04em}.brand span{color:var(--blue)}
+nav{display:flex;align-items:center;gap:22px;font-size:.91rem;color:#4c586b}nav a:hover{color:var(--blue)}
+.controls{display:flex;gap:8px;align-items:center}.pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer;color:var(--ink)}
+.hero{padding:88px 0 72px;display:grid;grid-template-columns:1.25fr .75fr;gap:52px;align-items:center}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:var(--soft);color:var(--blue);padding:7px 13px;border-radius:999px;font-size:.82rem;font-weight:750}
+h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1.02;letter-spacing:-.075em;margin:20px 0 14px}h1 span{color:var(--blue)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:620px}.quote{margin:26px 0 0;padding-left:17px;border-left:3px solid var(--blue);font-weight:750;font-size:1.06rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:12px 18px;font-weight:750;background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(40,120,232,.2)}.btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.hero-card{background:linear-gradient(145deg,#eaf2ff,#fff 58%,#e9f5ff);border:1px solid #dfe9f8;border-radius:30px;min-height:350px;display:grid;place-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero-card:before,.hero-card:after{content:"";position:absolute;border:1px solid rgba(40,120,232,.14);border-radius:50%;width:280px;height:280px}.hero-card:after{width:360px;height:360px}
+.initials{width:150px;height:150px;border-radius:38px;display:grid;place-items:center;background:#fff;color:var(--blue);font-size:3rem;font-weight:900;letter-spacing:-.08em;box-shadow:0 18px 50px rgba(40,120,232,.16);z-index:1}
+section{padding:62px 0}.section-head{margin-bottom:26px}.kicker{color:var(--blue);font-size:.78rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.05em;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 28px rgba(23,32,51,.035)}.tile h3{margin:0 0 7px;font-size:1.05rem}.tile p{margin:0;color:var(--muted);font-size:.93rem}.symbol{width:42px;height:42px;border-radius:13px;background:var(--soft);color:var(--blue);display:grid;place-items:center;font-weight:900;margin-bottom:15px}
+.socials{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.social{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px;display:flex;flex-direction:column;gap:3px;transition:.2s}.social:hover{transform:translateY(-3px);border-color:#b8d2fa;box-shadow:var(--shadow)}.social strong{font-size:.94rem}.social small{color:var(--muted);overflow-wrap:anywhere}
+.note{background:#fff;border:1px dashed #cbd6e5;border-radius:18px;padding:22px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.bn{display:none}body.bangla .en{display:none}body.bangla .bn{display:initial}
+@media(max-width:850px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:60px}.hero-card{min-height:260px}.socials{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.socials{grid-template-columns:repeat(2,1fr)}section{padding:45px 0}.nav{height:66px}.hero{gap:28px}.hero-card{min-height:220px}.initials{width:120px;height:120px;font-size:2.4rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">P.Rj <span>Nadim</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#home"><span class="en">Home</span><span class="bn">হোম</span></a>
+    <a href="#about"><span class="en">About</span><span class="bn">পরিচিতি</span></a>
+    <a href="#spaces"><span class="en">My Space</span><span class="bn">আমার জগৎ</span></a>
+    <a href="#social"><span class="en">Social</span><span class="bn">সোশ্যাল</span></a>
+  </nav>
+  <div class="controls"><button class="pill" id="lang" type="button" aria-label="Switch language">বাংলা</button></div>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <span class="eyebrow"><span class="en">PERSONAL WEBSITE</span><span class="bn">ব্যক্তিগত ওয়েবসাইট</span></span>
+    <h1>P.Rj <span>Nadim</span></h1>
+    <p class="lead en">Welcome to my personal world. A space to explore my photos, lifestyle, creative expressions, interests and digital presence.</p>
+    <p class="lead bn">আমার ব্যক্তিগত জগতে স্বাগতম। এখানে থাকবে আমার ছবি, জীবনযাপন, সৃজনশীলতা, আগ্রহ এবং অনলাইন উপস্থিতির নানা দিক।</p>
+    <p class="quote">“I'm crazy and all the best people are crazy.”</p>
+    <div class="actions"><a class="btn" href="#about"><span class="en">Explore My World</span><span class="bn">আমার সম্পর্কে জানুন</span></a><a class="btn secondary" href="#social"><span class="en">Find Me Online</span><span class="bn">সোশ্যাল মিডিয়া</span></a></div>
+  </div>
+  <div class="hero-card" aria-label="P.Rj Nadim monogram placeholder"><div class="initials">PN</div></div>
+</section>
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="kicker">01 / ABOUT</div><h2><span class="en">A little about this space</span><span class="bn">এই ওয়েবসাইট সম্পর্কে</span></h2>
+  <p class="en">A personal space for my identity, interests and digital journey.</p><p class="bn">আমার পরিচয়, আগ্রহ ও ডিজিটাল উপস্থিতির জন্য একটি ব্যক্তিগত জায়গা।</p></div>
+  <div class="tile"><p class="en">This website brings my online profiles together and will grow with my photos, activities, projects and personal updates. More details will be added as I share them.</p><p class="bn">এই ওয়েবসাইটে আমার অনলাইন প্রোফাইলগুলো এক জায়গায় থাকবে। সময়ের সঙ্গে আমার ছবি, কার্যক্রম, প্রজেক্ট ও ব্যক্তিগত আপডেট যুক্ত হবে।</p></div>
+</div></section>
+<section id="spaces"><div class="wrap">
+  <div class="section-head"><div class="kicker">02 / MY SPACE</div><h2><span class="en">Explore my world</span><span class="bn">আমার জগৎ ঘুরে দেখুন</span></h2><p class="en">Sections that will be expanded with my own content.</p><p class="bn">আমার নিজস্ব কনটেন্ট দিয়ে এই বিভাগগুলো ধীরে ধীরে সাজানো হবে।</p></div>
+  <div class="grid">
+    <article class="tile"><div class="symbol">01</div><h3><span class="en">Photo Gallery</span><span class="bn">ছবির গ্যালারি</span></h3><p class="en">Personal photos and memorable moments.</p><p class="bn">ব্যক্তিগত ছবি ও স্মরণীয় মুহূর্ত।</p></article>
+    <article class="tile"><div class="symbol">02</div><h3><span class="en">Activities</span><span class="bn">কার্যক্রম</span></h3><p class="en">Updates and things I take part in.</p><p class="bn">আমার কাজ ও বিভিন্ন কার্যক্রমের খবর।</p></article>
+    <article class="tile"><div class="symbol">03</div><h3><span class="en">Projects & Portfolio</span><span class="bn">প্রজেক্ট ও পোর্টফোলিও</span></h3><p class="en">Selected work, projects and achievements.</p><p class="bn">নির্বাচিত কাজ, প্রজেক্ট ও অর্জন।</p></article>
+  </div>
+</div></section>
+<section id="social"><div class="wrap">
+  <div class="section-head"><div class="kicker">03 / CONNECT</div><h2><span class="en">Find me on social media</span><span class="bn">সোশ্যাল মিডিয়ায় আমাকে খুঁজুন</span></h2><p class="en">Follow or connect through these profiles.</p><p class="bn">নিচের প্রোফাইলগুলোর মাধ্যমে যুক্ত হতে পারেন।</p></div>
+  <div class="socials">
+    <a class="social" href="https://t.me/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>Telegram</strong><small>@mdnadimprj</small></a>
+    <a class="social" href="https://youtube.com/@prjnadim" target="_blank" rel="noopener noreferrer"><strong>YouTube</strong><small>@prjnadim</small></a>
+    <a class="social" href="https://instagram.com/prjnadim" target="_blank" rel="noopener noreferrer"><strong>Instagram</strong><small>@prjnadim</small></a>
+    <a class="social" href="https://threads.net/@prjnadim" target="_blank" rel="noopener noreferrer"><strong>Threads</strong><small>@prjnadim</small></a>
+    <a class="social" href="https://facebook.com/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>Facebook Page</strong><small>@mdnadimprj</small></a>
+    <a class="social" href="https://facebook.com/prjnajim" target="_blank" rel="noopener noreferrer"><strong>Facebook ID</strong><small>@prjnajim</small></a>
+    <a class="social" href="https://pinterest.com/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>Pinterest</strong><small>mdnadimprj</small></a>
+    <a class="social" href="https://tiktok.com/@mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>TikTok</strong><small>mdnadimprj</small></a>
+    <a class="social" href="https://x.com/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>X</strong><small>mdnadimprj</small></a>
+    <a class="social" href="https://snapchat.com/add/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>Snapchat</strong><small>mdnadimprj</small></a>
+  </div>
+</div></section>
+<section><div class="wrap"><div class="note"><strong><span class="en">More coming soon.</span><span class="bn">আরও কনটেন্ট আসছে।</span></strong> <span class="en">The gallery, biography and project details will be personalized with information and photos supplied by me.</span><span class="bn">আমার দেওয়া তথ্য ও ছবি দিয়ে গ্যালারি, জীবনী এবং প্রজেক্টের বিস্তারিত সাজানো হবে।</span></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> P.Rj Nadim</span><span><span class="en">Made as my personal corner on the web.</span><span class="bn">ইন্টারনেটে আমার ব্যক্তিগত ঠিকানা।</span></span></div></footer>
+<script>
+const langButton=document.getElementById('lang');
+langButton.addEventListener('click',()=>{const bn=document.body.classList.toggle('bangla');document.documentElement.lang=bn?'bn':'en';langButton.textContent=bn?'English':'বাংলা';});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
