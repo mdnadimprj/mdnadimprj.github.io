@@ -1,126 +1,39 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="P.Rj Nadim — personal website, photos, activities and digital presence.">
-<meta name="theme-color" content="#080808">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808"><meta name="description" content="P.Rj Nadim — personal website and categorized photo gallery.">
 <title>P.Rj Nadim — Personal Website</title>
 <style>
-#scroll-progress{position:fixed;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,#b9822d,#ffe6a3,#d8ad55);z-index:20;box-shadow:0 0 12px rgba(244,213,138,.7)}
-#ambient-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;opacity:.62}
-#cursor-glow{position:fixed;left:0;top:0;width:340px;height:340px;border-radius:50%;pointer-events:none;z-index:4;background:radial-gradient(circle,rgba(216,173,85,.12),rgba(216,173,85,.035) 38%,transparent 70%);transform:translate(-50%,-50%);mix-blend-mode:screen;opacity:0;transition:opacity .3s}
-.hero-card{transform-style:preserve-3d;transition:transform .18s ease-out;will-change:transform}.profile-photo{transform:translateZ(35px);transition:box-shadow .3s,border-color .3s}.hero-card:hover .profile-photo{box-shadow:0 25px 65px rgba(0,0,0,.72),0 0 42px rgba(216,173,85,.3);border-color:#fff0c2}
-.gallery-stage{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch}.gallery-feature{position:relative;min-height:340px;border:1px solid rgba(244,213,138,.4);border-radius:24px;overflow:hidden;background:#17130d;box-shadow:var(--shadow);isolation:isolate}.gallery-feature img{width:100%;height:100%;min-height:340px;object-fit:cover;display:block;filter:saturate(.88);transition:transform .8s,filter .5s}.gallery-feature:hover img{transform:scale(1.07);filter:saturate(1.08)}.gallery-feature:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.78),transparent 60%);pointer-events:none}.gallery-caption{position:absolute;z-index:1;bottom:20px;left:22px;color:#fff}.gallery-caption strong{display:block;font-size:1.35rem}.gallery-caption span{color:#e8d4aa;font-size:.9rem}.gallery-side{display:grid;gap:18px}.gallery-card{border:1px solid var(--line);border-radius:22px;padding:24px;min-height:155px;background:radial-gradient(circle at 90% 10%,rgba(216,173,85,.2),transparent 45%),linear-gradient(145deg,#1a1711,#101010);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;position:relative;transition:transform .35s,border-color .35s}.gallery-card:hover{transform:translateY(-5px);border-color:var(--gold)}.gallery-card:before{content:"";position:absolute;width:130px;height:130px;border:1px solid rgba(244,213,138,.2);border-radius:50%;right:-28px;top:-40px;box-shadow:0 0 0 18px rgba(244,213,138,.035),0 0 0 38px rgba(244,213,138,.025);transition:transform .6s}.gallery-card:hover:before{transform:scale(1.2) rotate(25deg)}.gallery-card strong{color:#f3dfb7;font-size:1.08rem;position:relative}.gallery-card small{color:var(--muted);position:relative}
-@media(max-width:650px){.gallery-stage{grid-template-columns:1fr}.gallery-feature,.gallery-feature img{min-height:280px}}
-:root{--bg:#080808;--paper:#121212;--ink:#f5f1e8;--muted:#b3aa9b;--gold:#d8ad55;--gold2:#f4d58a;--line:rgba(216,173,85,.2);--soft:rgba(216,173,85,.1);--shadow:0 22px 70px rgba(0,0,0,.5)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 8%,#211a0d 0,transparent 32%),var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:5;background:rgba(8,8,8,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;font-size:1.15rem;letter-spacing:-.04em}.brand span,h1 span{color:var(--gold)}
-h1 span{background:linear-gradient(100deg,#b9822d,#ffe6a3,#d8ad55,#fff0c2);background-size:240% auto;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:gold-shimmer 5s linear infinite}
-nav{display:flex;align-items:center;gap:22px;font-size:.91rem;color:#c5bcae}nav a{transition:color .2s}nav a:hover{color:var(--gold2)}
-.controls{display:flex;gap:8px;align-items:center}.pill{border:1px solid var(--line);background:#15120d;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer;color:var(--gold2)}
-.hero{padding:88px 0 72px;display:grid;grid-template-columns:1.25fr .75fr;gap:52px;align-items:center}
-.eyebrow{display:inline-flex;gap:8px;align-items:center;background:var(--soft);border:1px solid var(--line);color:var(--gold2);padding:7px 13px;border-radius:999px;font-size:.82rem;font-weight:750;letter-spacing:.08em}
-h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1.02;letter-spacing:-.075em;margin:20px 0 14px}.lead{font-size:1.12rem;color:var(--muted);max-width:620px}.quote{margin:26px 0 0;padding-left:17px;border-left:3px solid var(--gold);font-weight:750;font-size:1.06rem;color:#e9d6ad}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:12px 18px;font-weight:750;background:linear-gradient(135deg,var(--gold2),#b9822d);color:#171109;box-shadow:0 8px 25px rgba(216,173,85,.2);transition:transform .25s,filter .25s}.btn:hover{transform:translateY(-3px) scale(1.025);filter:brightness(1.08)}.btn{position:relative;overflow:hidden}.btn:after{content:"";position:absolute;top:-60%;left:-70%;width:45%;height:220%;background:rgba(255,255,255,.3);transform:rotate(25deg);transition:left .65s}.btn:hover:after{left:135%}.btn.secondary{background:#17130d;color:var(--gold2);border:1px solid var(--line);box-shadow:none}
-.hero-card{background:radial-gradient(circle at 50% 45%,#382912 0,#17130d 43%,#0d0d0d 75%);border:1px solid rgba(244,213,138,.5);border-radius:30px;min-height:390px;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(216,173,85,.035),0 0 55px rgba(216,173,85,.13),var(--shadow);position:relative;overflow:hidden;isolation:isolate}
-.hero-card:before{content:"";position:absolute;inset:-60%;background:conic-gradient(from 0deg,transparent 0 68%,rgba(244,213,138,.24) 76%,transparent 84%);animation:orbit 12s linear infinite;z-index:-1}.hero-card:after{content:"";position:absolute;inset:13px;border:1px solid rgba(244,213,138,.2);border-radius:22px;pointer-events:none}
-.profile-photo{display:block;width:min(78%,330px);height:330px;object-fit:cover;object-position:center;border-radius:24px;border:2px solid var(--gold2);box-shadow:0 18px 55px rgba(0,0,0,.65),0 0 28px rgba(216,173,85,.18);z-index:1;background:#17130d;animation:float 5s ease-in-out infinite}
-section{padding:62px 0}.section-head{margin-bottom:26px}.kicker{color:var(--gold);font-size:.78rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.05em;margin:5px 0}.section-head p{color:var(--muted);margin:0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{background:linear-gradient(145deg,#171717,#101010);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 28px rgba(0,0,0,.18);transition:transform .25s,border-color .25s,box-shadow .25s}.tile:hover{transform:translateY(-7px) scale(1.012);border-color:rgba(244,213,138,.65);box-shadow:0 15px 38px rgba(216,173,85,.12)}.tile h3{margin:0 0 7px;font-size:1.05rem;color:#f5e5c3}.tile p{margin:0;color:var(--muted);font-size:.93rem}.symbol{width:42px;height:42px;border-radius:13px;background:var(--soft);border:1px solid var(--line);color:var(--gold2);display:grid;place-items:center;font-weight:900;margin-bottom:15px}
-.socials{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.social{background:#121212;border:1px solid var(--line);border-radius:15px;padding:15px;display:flex;flex-direction:column;gap:3px;transition:.25s}.social:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 30px rgba(216,173,85,.1)}.social strong{font-size:.94rem;color:#f3dfb7}.social small{color:var(--muted);overflow-wrap:anywhere}
-.note{background:#12110e;border:1px dashed rgba(216,173,85,.4);border-radius:18px;padding:22px;color:var(--muted)}.note strong{color:var(--gold2)}
-footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.bn{display:none}body.bangla .en{display:none}body.bangla .bn{display:initial}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
-@keyframes gold-shimmer{to{background-position:240% center}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes orbit{to{transform:rotate(360deg)}}
-@media(max-width:850px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:60px}.hero-card{min-height:300px}.socials{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.socials{grid-template-columns:repeat(2,1fr)}section{padding:45px 0}.nav{height:66px}.hero{gap:28px}.hero-card{min-height:250px}.profile-photo{height:220px;width:220px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style>
-</head>
-<body>
-<div id="scroll-progress" aria-hidden="true"></div><div id="cursor-glow" aria-hidden="true"></div><canvas id="ambient-canvas" aria-hidden="true"></canvas>
-<header><div class="wrap nav">
-  <a class="brand" href="#home">P.Rj <span>Nadim</span></a>
-  <nav aria-label="Main navigation">
-    <a href="#home"><span class="en">Home</span><span class="bn">হোম</span></a>
-    <a href="#about"><span class="en">About</span><span class="bn">পরিচিতি</span></a><a href="#gallery"><span class="en">Gallery</span><span class="bn">গ্যালারি</span></a>
-    <a href="#spaces"><span class="en">My Space</span><span class="bn">আমার জগৎ</span></a>
-    <a href="#social"><span class="en">Social</span><span class="bn">সোশ্যাল</span></a>
-  </nav>
-  <div class="controls"><button class="pill" id="lang" type="button" aria-label="Switch language">বাংলা</button></div>
-</div></header>
-<main>
-<section class="wrap hero" id="home">
-  <div>
-    <span class="eyebrow"><span class="en">PERSONAL WEBSITE</span><span class="bn">ব্যক্তিগত ওয়েবসাইট</span></span>
-    <h1>P.Rj <span>Nadim</span></h1>
-    <p class="lead en">Welcome to my personal world. A space to explore my photos, lifestyle, creative expressions, interests and digital presence.</p>
-    <p class="lead bn">আমার ব্যক্তিগত জগতে স্বাগতম। এখানে থাকবে আমার ছবি, জীবনযাপন, সৃজনশীলতা, আগ্রহ এবং অনলাইন উপস্থিতির নানা দিক।</p>
-    <p class="quote">“I'm crazy and all the best people are crazy.”</p>
-    <div class="actions"><a class="btn" href="#about"><span class="en">Explore My World</span><span class="bn">আমার সম্পর্কে জানুন</span></a><a class="btn secondary" href="#social"><span class="en">Find Me Online</span><span class="bn">সোশ্যাল মিডিয়া</span></a></div>
-  </div>
-  <div class="hero-card" id="profile-3d"><img class="profile-photo" src="profile-new.jpg" alt="P.Rj Nadim — profile portrait"></div>
-</section>
-<section id="about"><div class="wrap">
-  <div class="section-head"><div class="kicker">01 / ABOUT</div><h2><span class="en">A little about this space</span><span class="bn">এই ওয়েবসাইট সম্পর্কে</span></h2>
-  <p class="en">A personal space for my identity, interests and digital journey.</p><p class="bn">আমার পরিচয়, আগ্রহ ও ডিজিটাল উপস্থিতির জন্য একটি ব্যক্তিগত জায়গা।</p></div>
-  <div class="tile"><h3 class="en">Welcome to My Personal World</h3><h3 class="bn">আমার ব্যক্তিগত জগতে স্বাগতম</h3><p class="en">A personal space to explore my photos, lifestyle, creative expressions, interests and digital presence.</p><p class="bn">এখানে থাকবে আমার ছবি, জীবনযাপন, সৃজনশীলতা, আগ্রহ এবং অনলাইন কার্যক্রমের নানা দিক।</p><p class="quote">“I'm crazy and all the best people are crazy.”</p></div>
-</div></section>
-<section id="gallery"><div class="wrap"><div class="section-head"><div class="kicker">02 / VISUAL MOMENTS</div><h2><span class="en">A glimpse of my world</span><span class="bn">আমার জগতের কিছু মুহূর্ত</span></h2><p class="en">A living photo feature with a little motion and depth.</p><p class="bn">ছবির সঙ্গে হালকা অ্যানিমেশন ও থ্রিডি অনুভূতি।</p></div><div class="gallery-stage"><article class="gallery-feature reveal"><img src="profile-new.jpg" alt="P.Rj Nadim portrait"><div class="gallery-caption"><strong>P.Rj Nadim</strong><span><span class="en">Personal moments</span><span class="bn">ব্যক্তিগত মুহূর্ত</span></span></div></article><div class="gallery-side"><article class="gallery-card reveal"><strong><span class="en">Creative Journey</span><span class="bn">সৃজনশীল যাত্রা</span></strong><small><span class="en">Ideas, interests & expression</span><span class="bn">ভাবনা, আগ্রহ ও প্রকাশ</span></small></article><article class="gallery-card reveal"><strong><span class="en">My Activities</span><span class="bn">আমার কার্যক্রম</span></strong><small><span class="en">More stories coming soon</span><span class="bn">আরও গল্প আসছে</span></small></article></div></div></div></section>
-<section id="spaces"><div class="wrap">
-  <div class="section-head"><div class="kicker">02 / MY SPACE</div><h2><span class="en">Explore my world</span><span class="bn">আমার জগৎ ঘুরে দেখুন</span></h2><p class="en">Sections that will be expanded with my own content.</p><p class="bn">আমার নিজস্ব কনটেন্ট দিয়ে এই বিভাগগুলো ধীরে ধীরে সাজানো হবে।</p></div>
-  <div class="grid">
-    <article class="tile"><div class="symbol">01</div><h3><span class="en">Photo Gallery</span><span class="bn">ছবির গ্যালারি</span></h3><p class="en">Personal photos and memorable moments.</p><p class="bn">ব্যক্তিগত ছবি ও স্মরণীয় মুহূর্ত।</p></article>
-    <article class="tile"><div class="symbol">02</div><h3><span class="en">Activities</span><span class="bn">কার্যক্রম</span></h3><p class="en">Updates and things I take part in.</p><p class="bn">আমার কাজ ও বিভিন্ন কার্যক্রমের খবর।</p></article>
-    <article class="tile"><div class="symbol">03</div><h3><span class="en">Projects & Portfolio</span><span class="bn">প্রজেক্ট ও পোর্টফোলিও</span></h3><p class="en">Selected work, projects and achievements.</p><p class="bn">নির্বাচিত কাজ, প্রজেক্ট ও অর্জন।</p></article>
-  </div>
-</div></section>
-<section id="social"><div class="wrap">
-  <div class="section-head"><div class="kicker">03 / CONNECT</div><h2><span class="en">Find me on social media</span><span class="bn">সোশ্যাল মিডিয়ায় আমাকে খুঁজুন</span></h2><p class="en">Follow or connect through these profiles.</p><p class="bn">নিচের প্রোফাইলগুলোর মাধ্যমে যুক্ত হতে পারেন।</p></div>
-  <div class="socials">
-    <a class="social" href="https://t.me/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>Telegram</strong><small>@mdnadimprj</small></a>
-    <a class="social" href="https://youtube.com/@prjnadim" target="_blank" rel="noopener noreferrer"><strong>YouTube</strong><small>@prjnadim</small></a>
-    <a class="social" href="https://instagram.com/prjnadim" target="_blank" rel="noopener noreferrer"><strong>Instagram</strong><small>@prjnadim</small></a>
-    <a class="social" href="https://threads.net/@prjnadim" target="_blank" rel="noopener noreferrer"><strong>Threads</strong><small>@prjnadim</small></a>
-    <a class="social" href="https://facebook.com/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>Facebook Page</strong><small>@mdnadimprj</small></a>
-    <a class="social" href="https://facebook.com/prjnajim" target="_blank" rel="noopener noreferrer"><strong>Facebook ID</strong><small>@prjnajim</small></a>
-    <a class="social" href="https://pinterest.com/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>Pinterest</strong><small>mdnadimprj</small></a>
-    <a class="social" href="https://tiktok.com/@mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>TikTok</strong><small>mdnadimprj</small></a>
-    <a class="social" href="https://x.com/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>X</strong><small>mdnadimprj</small></a>
-    <a class="social" href="https://snapchat.com/add/mdnadimprj" target="_blank" rel="noopener noreferrer"><strong>Snapchat</strong><small>mdnadimprj</small></a>
-  </div>
-</div></section>
-<section><div class="wrap"><div class="note"><strong><span class="en">More coming soon.</span><span class="bn">আরও কনটেন্ট আসছে।</span></strong> <span class="en">The gallery, biography and project details will be personalized with information and photos supplied by me.</span><span class="bn">আমার দেওয়া তথ্য ও ছবি দিয়ে গ্যালারি, জীবনী এবং প্রজেক্টের বিস্তারিত সাজানো হবে।</span></div></div></section>
-</main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> P.Rj Nadim</span><span><span class="en">Made as my personal corner on the web.</span><span class="bn">ইন্টারনেটে আমার ব্যক্তিগত ঠিকানা।</span></span></div></footer>
+:root{--bg:#080808;--panel:#14120e;--gold:#d8ad55;--gold2:#f4d58a;--muted:#b7ae9f;--line:rgba(216,173,85,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0,#211a0d,transparent 36%),var(--bg);color:#f5f1e8;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.wrap{width:min(1120px,92%);margin:auto}header{position:sticky;top:0;z-index:5;background:#080808df;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;font-size:1.2rem}.brand span,h1 span{color:var(--gold2)}nav{display:flex;gap:22px}a{color:inherit;text-decoration:none}nav a:hover{color:var(--gold2)}button{font:inherit;cursor:pointer}
+.pill{border:1px solid var(--line);background:#17130d;color:var(--gold2);padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:75px 0 55px;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.eyebrow,.kicker{color:var(--gold2);letter-spacing:.12em;font-size:.8rem;font-weight:800}
+h1{font-size:clamp(3rem,7vw,5.7rem);line-height:1.02;letter-spacing:-.07em;margin:15px 0}.lead{color:var(--muted);max-width:600px;font-size:1.1rem}
+.hero-photo{width:min(100%,350px);height:350px;object-fit:cover;border:2px solid var(--gold2);border-radius:26px;box-shadow:0 20px 65px #000,0 0 38px #d8ad5533;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-9px)}}section{padding:48px 0}h2{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.05em;margin:4px 0}.sub{color:var(--muted);margin-top:0}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:25px 0}.filter{border:1px solid var(--line);background:#14120e;color:#e7d6b2;padding:10px 15px;border-radius:999px;transition:.2s}.filter.active,.filter:hover{background:linear-gradient(130deg,#f4d58a,#b9822d);color:#171109;border-color:transparent}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.photo{border:1px solid var(--line);border-radius:17px;overflow:hidden;background:var(--panel);padding:0;position:relative;aspect-ratio:3/4;transition:transform .25s,border-color .25s}.photo:hover{transform:translateY(-5px);border-color:var(--gold2)}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.photo:hover img{transform:scale(1.06)}.photo:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#0009);pointer-events:none}
+.count{color:var(--muted);font-size:.9rem}.empty{padding:30px;color:var(--muted)}
+.modal{position:fixed;inset:0;background:#000e;display:none;place-items:center;z-index:10;padding:25px}.modal.open{display:grid}.modal img{max-width:min(92vw,900px);max-height:85vh;object-fit:contain;border:1px solid var(--gold);border-radius:12px}.close{position:absolute;top:18px;right:22px;border:1px solid var(--line);background:#17130d;color:#fff;border-radius:50%;width:42px;height:42px;font-size:1.4rem}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);margin-top:35px}.bn{display:none}body.bangla .en{display:none}body.bangla .bn{display:initial}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:45px}.hero-photo{height:280px;width:280px}.gallery{grid-template-columns:repeat(3,1fr)}nav{display:none}}
+@media(max-width:540px){.gallery{grid-template-columns:repeat(2,1fr);gap:9px}.nav{height:62px}section{padding:35px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="#home">P.Rj <span>Nadim</span></a><nav><a href="#home"><span class="en">Home</span><span class="bn">হোম</span></a><a href="#gallery"><span class="en">Photo Gallery</span><span class="bn">ছবির গ্যালারি</span></a><a href="#about"><span class="en">About</span><span class="bn">পরিচিতি</span></a></nav><button class="pill" id="lang">বাংলা</button></div></header>
+<main><section class="wrap hero" id="home"><div><div class="eyebrow">PERSONAL WEBSITE</div><h1>P.Rj <span>Nadim</span></h1><p class="lead en">Welcome to my personal world — explore my photos, interests, lifestyle and creative moments.</p><p class="lead bn">আমার ব্যক্তিগত জগতে স্বাগতম — আমার ছবি, আগ্রহ, জীবনযাপন ও সৃজনশীল মুহূর্তগুলো ঘুরে দেখুন।</p><p style="color:#e9d6ad;font-weight:700">“I'm crazy and all the best people are crazy.”</p></div><img class="hero-photo" src="photos/portraits-profile/22-portraits-profile-22.jpg" alt="P.Rj Nadim profile"></section>
+<section id="gallery"><div class="wrap"><div class="kicker">01 / PHOTO COLLECTION</div><h2><span class="en">My Photo Gallery</span><span class="bn">আমার ছবির গ্যালারি</span></h2><p class="sub en">Browse all photos by category. Tap any photo to view it larger.</p><p class="sub bn">ক্যাটাগরি অনুযায়ী সব ছবি দেখুন। যেকোনো ছবিতে চাপ দিলে বড় করে দেখতে পারবেন।</p><div class="filters" id="filters"></div><p class="count" id="count"></p><div class="gallery" id="gallery-grid"></div></div></section>
+<section id="about"><div class="wrap"><div class="kicker">02 / ABOUT</div><h2><span class="en">A little about this space</span><span class="bn">এই ওয়েবসাইট সম্পর্কে</span></h2><p class="sub en">A personal space for my identity, interests and digital journey.</p><p class="sub bn">আমার পরিচয়, আগ্রহ ও ডিজিটাল যাত্রার ব্যক্তিগত ঠিকানা।</p></div></section></main>
+<footer><div class="wrap">© <span id="year"></span> P.Rj Nadim</div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Photo preview"><button class="close" id="close" aria-label="Close">×</button><img id="modal-img" alt=""></div>
 <script>
-/* Soft ambient gold particles, kept subtle and disabled for reduced-motion users. */
-(()=>{
- const canvas=document.getElementById('ambient-canvas'),ctx=canvas.getContext('2d');
- const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- if(reduce||!ctx)return;
- let w=0,h=0,particles=[];
- const resize=()=>{w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);particles=Array.from({length:Math.min(58,Math.floor(innerWidth/22))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:.5+Math.random()*1.5,v:.12+Math.random()*.28,a:.16+Math.random()*.38,phase:Math.random()*6.28}));};
- resize();addEventListener('resize',resize,{passive:true});
- let frame=0;
- const draw=()=>{ctx.clearRect(0,0,innerWidth,innerHeight);particles.forEach(p=>{p.y-=p.v;p.phase+=.012;if(p.y<-5){p.y=innerHeight+5;p.x=Math.random()*innerWidth;}ctx.beginPath();ctx.arc(p.x+Math.sin(p.phase)*5,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(244,213,138,'+(p.a*(.65+.35*Math.sin(p.phase)))+')';ctx.fill();});frame=requestAnimationFrame(draw);};
- draw();
- document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(frame)}else{cancelAnimationFrame(frame);draw()}});
-})();
-const glow=document.getElementById('cursor-glow');
-if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px';glow.style.opacity='1';},{passive:true});document.addEventListener('pointerleave',()=>glow.style.opacity='0');const card=document.getElementById('profile-3d');card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(900px) rotateY('+(x*12)+'deg) rotateX('+(-y*10)+'deg)';});card.addEventListener('pointerleave',()=>card.style.transform='perspective(900px) rotateY(0) rotateX(0)');}
-const progress=document.getElementById('scroll-progress');
-const updateProgress=()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';};
-addEventListener('scroll',updateProgress,{passive:true});updateProgress();
-document.querySelectorAll(".hero > div, .section-head, .tile, .social, .note").forEach(el=>el.classList.add("reveal"));
-const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target);}}),{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
-const langButton=document.getElementById('lang');
-langButton.addEventListener('click',()=>{const bn=document.body.classList.toggle('bangla');document.documentElement.lang=bn?'bn':'en';langButton.textContent=bn?'English':'বাংলা';});
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body></html>
+const categories=[{"id": "portraits-profile", "en": "Portrait & Profile", "bn": "পোর্ট্রেট ও প্রোফাইল", "icon": "👤"}, {"id": "lifestyle-fashion", "en": "Lifestyle & Fashion", "bn": "লাইফস্টাইল ও ফ্যাশন", "icon": "✨"}, {"id": "books-reading", "en": "Books & Reading", "bn": "বই ও পড়াশোনা", "icon": "📚"}, {"id": "travel-nature", "en": "Travel & Nature", "bn": "ভ্রমণ ও প্রকৃতি", "icon": "🌿"}, {"id": "creative-quotes", "en": "Creative Photography & Quotes", "bn": "সৃজনশীল ছবি ও উক্তি", "icon": "🎨"}, {"id": "memories-moments", "en": "Memories & Moments", "bn": "স্মৃতি ও মুহূর্ত", "icon": "💫"}];const photos=[{"src": "photos/portraits-profile/02-portraits-profile-2.jpg", "cat": "portraits-profile", "alt": "02 portraits profile 2"}, {"src": "photos/portraits-profile/03-portraits-profile-3.jpg", "cat": "portraits-profile", "alt": "03 portraits profile 3"}, {"src": "photos/portraits-profile/09-portraits-profile-9.jpg", "cat": "portraits-profile", "alt": "09 portraits profile 9"}, {"src": "photos/portraits-profile/10-portraits-profile-10.jpg", "cat": "portraits-profile", "alt": "10 portraits profile 10"}, {"src": "photos/portraits-profile/11-portraits-profile-11.jpg", "cat": "portraits-profile", "alt": "11 portraits profile 11"}, {"src": "photos/portraits-profile/22-portraits-profile-22.jpg", "cat": "portraits-profile", "alt": "22 portraits profile 22"}, {"src": "photos/lifestyle-fashion/06-lifestyle-fashion-6.jpg", "cat": "lifestyle-fashion", "alt": "06 lifestyle fashion 6"}, {"src": "photos/lifestyle-fashion/08-lifestyle-fashion-8.jpg", "cat": "lifestyle-fashion", "alt": "08 lifestyle fashion 8"}, {"src": "photos/lifestyle-fashion/12-lifestyle-fashion-12.jpg", "cat": "lifestyle-fashion", "alt": "12 lifestyle fashion 12"}, {"src": "photos/lifestyle-fashion/13-lifestyle-fashion-13.jpg", "cat": "lifestyle-fashion", "alt": "13 lifestyle fashion 13"}, {"src": "photos/lifestyle-fashion/17-lifestyle-fashion-17.jpg", "cat": "lifestyle-fashion", "alt": "17 lifestyle fashion 17"}, {"src": "photos/lifestyle-fashion/24-lifestyle-fashion-24.jpg", "cat": "lifestyle-fashion", "alt": "24 lifestyle fashion 24"}, {"src": "photos/lifestyle-fashion/25-lifestyle-fashion-25.jpg", "cat": "lifestyle-fashion", "alt": "25 lifestyle fashion 25"}, {"src": "photos/books-reading/07-books-reading-7.jpg", "cat": "books-reading", "alt": "07 books reading 7"}, {"src": "photos/books-reading/18-books-reading-18.jpg", "cat": "books-reading", "alt": "18 books reading 18"}, {"src": "photos/books-reading/19-books-reading-19.jpg", "cat": "books-reading", "alt": "19 books reading 19"}, {"src": "photos/books-reading/20-books-reading-20.jpg", "cat": "books-reading", "alt": "20 books reading 20"}, {"src": "photos/books-reading/21-books-reading-21.jpg", "cat": "books-reading", "alt": "21 books reading 21"}, {"src": "photos/travel-nature/05-travel-nature-5.jpg", "cat": "travel-nature", "alt": "05 travel nature 5"}, {"src": "photos/travel-nature/26-travel-nature-26.jpg", "cat": "travel-nature", "alt": "26 travel nature 26"}, {"src": "photos/travel-nature/27-travel-nature-27.jpg", "cat": "travel-nature", "alt": "27 travel nature 27"}, {"src": "photos/creative-quotes/01-creative-quotes-1.jpg", "cat": "creative-quotes", "alt": "01 creative quotes 1"}, {"src": "photos/creative-quotes/04-creative-quotes-4.jpg", "cat": "creative-quotes", "alt": "04 creative quotes 4"}, {"src": "photos/creative-quotes/14-creative-quotes-14.jpg", "cat": "creative-quotes", "alt": "14 creative quotes 14"}, {"src": "photos/creative-quotes/23-creative-quotes-23.jpg", "cat": "creative-quotes", "alt": "23 creative quotes 23"}, {"src": "photos/memories-moments/15-memories-moments-15.jpg", "cat": "memories-moments", "alt": "15 memories moments 15"}, {"src": "photos/memories-moments/16-memories-moments-16.jpg", "cat": "memories-moments", "alt": "16 memories moments 16"}];let selected='all';
+const filters=document.getElementById('filters'),grid=document.getElementById('gallery-grid');
+function renderFilters(){const bn=document.body.classList.contains('bangla');filters.innerHTML='';[['all','All Photos','সব ছবি','✦'],...categories.map(c=>[c.id,c.en,c.bn,c.icon])].forEach(([id,en,bn,icon])=>{const b=document.createElement('button');b.className='filter'+(selected===id?' active':'');b.textContent=icon+' '+(document.body.classList.contains('bangla')?bn:en);b.onclick=()=>{selected=id;render()};filters.appendChild(b)})}
+function render(){renderFilters();const list=selected==='all'?photos:photos.filter(p=>p.cat===selected);document.getElementById('count').textContent=list.length+' photos';grid.innerHTML='';list.forEach(p=>{const b=document.createElement('button');b.className='photo';b.setAttribute('aria-label','Open '+p.alt);const im=document.createElement('img');im.src=p.src;im.alt=p.alt;im.loading='lazy';b.appendChild(im);b.onclick=()=>openPhoto(p);grid.appendChild(b)})}
+function openPhoto(p){document.getElementById('modal-img').src=p.src;document.getElementById('modal-img').alt=p.alt;document.getElementById('modal').classList.add('open')}
+function closePhoto(){document.getElementById('modal').classList.remove('open')}
+document.getElementById('close').onclick=closePhoto;document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')closePhoto()};document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
+document.getElementById('lang').onclick=()=>{const bn=document.body.classList.toggle('bangla');document.documentElement.lang=bn?'bn':'en';document.getElementById('lang').textContent=bn?'English':'বাংলা';render()};document.getElementById('year').textContent=new Date().getFullYear();render();
+</script></body></html>
