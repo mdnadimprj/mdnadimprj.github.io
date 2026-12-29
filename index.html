@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="P.Rj Nadim — personal creator portfolio, moments, work and social links.">
+  <title>P.Rj Nadim | Creator Portfolio</title>
+  <style>
+    :root{--bg:#090a0d;--panel:#121419;--muted:#a4a7b0;--gold:#e8bd62;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f7f8;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,10,13,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--gold)}.links{display:flex;gap:26px;color:#c6c7cc;font-size:14px}.links a:hover{color:var(--gold)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px;padding:70px 0}.eyebrow{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:700}.hero h1{font-size:clamp(48px,7vw,82px);line-height:1.02;letter-spacing:-.06em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{color:var(--muted);max-width:510px;font-size:17px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 20px;border-radius:999px;border:1px solid var(--gold);font-weight:700;font-size:14px}.btn.primary{background:var(--gold);color:#17130b}.btn.secondary{color:#fff;border-color:var(--line)}
+    .portrait{min-height:440px;border:1px solid rgba(232,189,98,.3);border-radius:28px;background:radial-gradient(ellipse at 50% 30%,#3a3020 0,#17171a 42%,#101115 75%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 90px #0008}.portrait:before{content:"";position:absolute;inset:18px;border:1px solid #ffffff16;border-radius:20px}.portrait .placeholder{text-align:center;color:#d7c59d}.portrait strong{display:block;font-size:22px;letter-spacing:.08em}.portrait small{color:#aaa}
+    section{padding:76px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;margin:5px 0}.section-head p{color:var(--muted);margin:0}.about{display:grid;grid-template-columns:1fr 1fr;gap:30px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px}.panel h3{margin-top:0}.panel p{color:var(--muted)}
+    .filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}.filter{background:#15171d;border:1px solid var(--line);color:#ddd;padding:9px 15px;border-radius:999px;cursor:pointer}.filter.active,.filter:hover{background:var(--gold);color:#17130b;border-color:var(--gold)}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.photo{min-height:245px;border-radius:18px;overflow:hidden;position:relative;background:linear-gradient(145deg,#282a30,#111318);border:1px solid var(--line);display:flex;align-items:end;padding:18px;transition:transform .35s,opacity .35s}.photo:hover{transform:translateY(-5px)}.photo:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 25%,#e8bd6226,transparent 40%)}.photo div{position:relative}.photo b{display:block}.photo span{font-size:12px;color:#b5b6bc}.photo.hidden{display:none}
+    .socials{display:flex;gap:12px;flex-wrap:wrap}.socials a{padding:12px 17px;border:1px solid var(--line);border-radius:12px;color:#ddd}.socials a:hover{border-color:var(--gold);color:var(--gold)}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:#858892;font-size:13px}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:760px){.links{gap:12px;font-size:12px}.hero{grid-template-columns:1fr;padding:55px 0;gap:28px}.portrait{min-height:330px}.about{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.photo{min-height:190px}}
+    @media(max-width:480px){.wrap{width:calc(100% - 28px)}nav{height:62px}.links a:nth-child(2){display:none}.gallery{grid-template-columns:1fr 1fr;gap:10px}.photo{min-height:155px;padding:12px}.section-head{display:block}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#">P.RJ <span>NADIM</span></a><div class="links"><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#social">Connect</a></div></nav></header>
+<main>
+  <section class="wrap hero">
+    <div class="reveal"><div class="eyebrow">Personal Creator Space</div><h1>Hello, I'm<br><em>P.Rj Nadim</em></h1><p>A personal space for my creative journey, favorite moments, activities and everything I want to share.</p><div class="actions"><a class="btn primary" href="#gallery">Explore Gallery</a><a class="btn secondary" href="#social">Connect With Me</a></div></div>
+    <div class="portrait reveal"><div class="placeholder"><strong>YOUR PROFILE PHOTO</strong><small>We’ll add your original photo here</small></div></div>
+  </section>
+  <section id="about" class="wrap reveal"><div class="section-head"><div><div class="eyebrow">Get to know me</div><h2>About Me</h2></div></div><div class="about"><article class="panel"><h3>My Story</h3><p>This section will introduce P.Rj Nadim. We can add your approved bio and personal details in the next step.</p></article><article class="panel"><h3>What I Share</h3><p>Photos, lifestyle, creative work, experiences and updates — organized in one place.</p></article></div></section>
+  <section id="gallery" class="wrap reveal"><div class="section-head"><div><div class="eyebrow">Moments & memories</div><h2>My Gallery</h2><p>Choose a category to explore.</p></div></div><div class="filters" role="group" aria-label="Photo categories"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="portrait">Portrait</button><button class="filter" data-filter="lifestyle">Lifestyle</button><button class="filter" data-filter="travel">Travel</button><button class="filter" data-filter="creative">Creative</button></div><div class="gallery">
+    <article class="photo" data-category="portrait"><div><b>Portrait Photos</b><span>Profile & personal looks</span></div></article>
+    <article class="photo" data-category="lifestyle"><div><b>Lifestyle</b><span>Everyday moments</span></div></article>
+    <article class="photo" data-category="travel"><div><b>Travel & Places</b><span>Memories from journeys</span></div></article>
+    <article class="photo" data-category="creative"><div><b>Creative Work</b><span>Projects & activities</span></div></article>
+    <article class="photo" data-category="portrait"><div><b>More Portraits</b><span>Personal collection</span></div></article>
+    <article class="photo" data-category="lifestyle"><div><b>My Moments</b><span>Life in frames</span></div></article>
+  </div></section>
+  <section id="social" class="wrap reveal"><div class="eyebrow">Stay connected</div><h2>Find Me Online</h2><p style="color:var(--muted)">Your verified social media links will be added here.</p><div class="socials"><a href="#social">Social link 1 — to add</a><a href="#social">Social link 2 — to add</a><a href="#social">Social link 3 — to add</a></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> P.Rj Nadim. All rights reserved.</div></footer>
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');const category=button.dataset.filter;document.querySelectorAll('.photo').forEach(photo=>photo.classList.toggle('hidden',category!=='all'&&photo.dataset.category!==category));}));
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
